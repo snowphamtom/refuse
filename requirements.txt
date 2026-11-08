@@ -1,1 +1,4 @@
 mcp>=1.30,<2
+pytest>=8.0
+# Optional for real Bedrock path (not required for core battery / MCP):
+# boto3>=1.34
