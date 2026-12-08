@@ -1,4 +1,4 @@
-mcp>=1.30,<2
-pytest>=8.0
+mcp>=2.3.0,<3
+pytest>=9.2.0
 # Optional for real Bedrock path (not required for core battery / MCP):
 # boto3>=1.34
